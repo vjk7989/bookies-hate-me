@@ -2,7 +2,7 @@
 
 A static dashboard that gives games and races a win chance from past results, and shows how earlier picks did. NFL, NBA, IPL, Big Bash, Formula 1, NASCAR, GT, GT3 and sim racing with Verstappen's teams, chess, Counter-Strike 2, Dota 2 and poker. For fun and information, not betting advice.
 
-**Open it: https://vjk7989.github.io/nfl-predictions/**
+**Open it: https://vjk7989.github.io/my-predictions/**
 
 This repository holds only the finished page in `site/`. It is made on the author's computer and updated by hand, so the date at the bottom of each page says how fresh it is.
 
