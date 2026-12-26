@@ -1,0 +1,1 @@
+import{Vt as e,cr as t,lr as n,nt as r}from"./index-owY4ybzw.js";var i=n(t()),a=[`axis`],o=i.forwardRef((t,n)=>i.createElement(r,{chartName:`LineChart`,defaultTooltipEventType:`axis`,validateTooltipEventTypes:a,tooltipPayloadSearcher:e,categoricalChartProps:t,ref:n}));export{o as t};
